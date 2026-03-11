@@ -1,0 +1,227 @@
+Device Info 3.4.1.3
+Date Created 2026-03-11 12:26:31
+
+Device
+--------------------------------------------------------
+Device Name : tw2223as-b2
+Model : TW2223AS-B2
+Manufacturer : rockchip
+Device : rk3399_Android12
+Board : rk30sdk
+Hardware : rk30board
+Brand : rockchip
+Build Fingerprint : rockchip/rk3399_Android12/rk3399_Android12:12/SP2A.220305.012/eng.pear.20250530.091623:userdebug/release-keys
+
+
+System
+--------------------------------------------------------
+Android Version : 12
+Version Name : Snow Cone V2
+Released Date : October 04, 2021
+Code Name : Android 12L
+API Level : 32
+Security Patch Level : 2022-03-05
+Bootloader : unknown
+Build Number : TW2223AS-B2-R08-V3.3-21-N01.1-H1.4-GG-20250530
+Baseband : null
+Java VM : 2.1.0
+Kernel : 4.19.232
+Language : English (en_US)
+OpenGL ES : 3.2
+Root Management Apps : No Apps Detected
+SELinux : Permissive
+Google Play Services : 26.09.31 (190400-877989800)
+Vulkan : Supported (1.3)
+Treble : Supported
+Seamless Updates : Not Supported
+
+
+CPU
+--------------------------------------------------------
+SoC : rk3399_android12 (no)
+no
+Processor : Rockchip RK3399
+CPU Architecture : 2 x 1.80 GHz
+4 x 1.42 GHz
+Supported ABIs : arm64-v8a, armeabi-v7a, armeabi
+CPU Hardware : Rockchip RK3399 EVB IND LPDDR4 Board lvds (Android)
+CPU Type : 64 Bit
+CPU Governor : interactive
+Cores : 6
+CPU Frequency : 2 x 408 MHz - 1800 MHz
+4 x 408 MHz - 1416 MHz
+GPU Renderer : Mali-T860
+GPU Vendor : ARM
+GPU Version : OpenGL ES 3.2 v1.r18p0-01rel0.8fe07285d44e34b76128afdd6f13ee46
+
+
+Battery
+--------------------------------------------------------
+Health : Unknown
+Level : 0%
+Status : Unknown
+Power Source : Battery
+Technology : 
+Temperature : 0 °C
+Voltage : 0 mV
+
+
+
+Network
+--------------------------------------------------------
+Type : Ethernet
+IP Address : 192.168.1.216
+Gateway : 192.168.1.1
+Subnet Mask : 255.255.255.0
+DNS1 : 2a02:2f04:1d9:8700::1
+DNS2 : 192.168.1.1
+Interface : eth0
+
+
+
+Connectivity
+--------------------------------------------------------
+Bluetooth
+------------------
+Bluetooth : Supported
+Multiple Advertisements : Not Supported
+Offloaded Filtering : Not Supported
+Offloaded Scan Batching : Not Supported
+Bluetooth LE (Low Energy) : Supported
+LE 2M PHY (High Speed) : Not Supported
+LE Coded PHY (Long Range) : Not Supported
+LE Extended Advertising : Not Supported
+LE Periodic Advertising : Not Supported
+
+Wi-Fi
+------------------
+WiFi Standard : Unknown
+WiFi Direct : Not Supported
+5GHz : Supported
+6GHz : Not Supported
+
+NFC
+------------------
+NFC : Not Supported
+Secure NFC : Not Supported
+
+Ultra Wide Band
+------------------
+Ultra Wide Band : Not Supported
+
+USB
+------------------
+USB Host : Supported
+USB Accessory : Supported
+USB Debugging : On
+
+
+Display
+--------------------------------------------------------
+Resolution : 1920 x 1080 Pixels (FHD)
+Density : 160 dpi (MDPI)
+Font Scale : 1.0
+Physical Size : 6.9 inches
+Refresh Rate : • 59.0 Hz
+HDR : Not Supported
+HDR Capabilities : None
+Brightness Level : 80%
+Brightness Mode : Manual
+Screen Timeout : 600 Seconds
+Orientation : Portrait
+
+
+Memory
+--------------------------------------------------------
+Random Access Memory
+------------------
+Total : 3836.0MB
+Available : 2099.0MB
+Used : 1801.0MB
+Used Percentage : 45%
+
+System Storage
+------------------
+Total : 0.94GB
+Available : 0.00GB
+Used : 0.94GB
+Used Percentage : 100%
+
+Internal Storage
+------------------
+Total : 22.40GB
+Available : 14.27GB
+Used : 8.13GB
+Used Percentage : 36%
+
+
+Camera
+--------------------------------------------------------
+
+Thermal
+--------------------------------------------------------
+gpu-thermal - 38.8 °C
+soc-thermal - 42.2 °C
+
+
+Sensors
+--------------------------------------------------------
+Accelerometer sensor
+------------------
+Vendor : The Android Open Source Project
+Type : ACCELEROMETER
+Power : 0.2mA
+
+Compass Magnetic field sensor
+------------------
+Vendor : The Android Open Source Project
+Type : MAGNETIC FIELD
+Power : 6.8mA
+
+Light sensor
+------------------
+Vendor : The Android Open Source Project
+Type : LIGHT
+Power : 0.5mA
+
+Gyroscope sensor
+------------------
+Vendor : The Android Open Source Project
+Type : GYROSCOPE
+Power : 6.1mA
+
+Game Rotation Vector Sensor
+------------------
+Vendor : AOSP
+Type : GAME ROTATION VECTOR
+Power : 13.1mA
+
+GeoMag Rotation Vector Sensor
+------------------
+Vendor : AOSP
+Type : GEOMAGNETIC ROTATION VECTOR
+Power : 13.1mA
+
+Gravity Sensor
+------------------
+Vendor : AOSP
+Type : GRAVITY
+Power : 13.1mA
+
+Linear Acceleration Sensor
+------------------
+Vendor : AOSP
+Type : LINEAR ACCELERATION
+Power : 13.1mA
+
+Rotation Vector Sensor
+------------------
+Vendor : AOSP
+Type : ROTATION VECTOR
+Power : 13.1mA
+
+Orientation Sensor
+------------------
+Vendor : AOSP
+Type : ORIENTATION
+Power : 13.1mA
